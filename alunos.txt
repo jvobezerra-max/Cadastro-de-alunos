@@ -1,0 +1,4 @@
+Batman,4.4
+Osvaldo,8.9
+Joao,6.7
+Pedro,1.0
